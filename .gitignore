@@ -1,0 +1,7 @@
+raw_data/
+data/
+processed/
+outputs/
+__pycache__/
+*.pyc
+.DS_Store
